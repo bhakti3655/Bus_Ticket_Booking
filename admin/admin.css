@@ -1,0 +1,134 @@
+/* ====== General Layout ====== */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    margin-top: 40px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 25px 30px;
+}
+
+/* ====== Headings ====== */
+h2 {
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h2::before {
+    content: "🚌";
+    font-size: 24px;
+}
+
+/* ====== Buttons ====== */
+.btn {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #007bff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+.btn-warning {
+    background: #f0ad4e;
+    border: none;
+}
+
+.btn-warning:hover {
+    background: #ec971f;
+}
+
+.btn-danger {
+    background: #dc3545;
+    border: none;
+}
+
+.btn-danger:hover {
+    background: #bb2d3b;
+}
+
+/* ====== Table Styling ====== */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+.table thead {
+    background: #343a40;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background: #f1f1f1;
+}
+
+/* ====== Badges ====== */
+.badge {
+    padding: 6px 10px;
+    font-size: 13px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+/* ====== Navbar (if used) ====== */
+.navbar {
+    background-color: #212529;
+    padding: 15px 20px;
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    color: #ccc !important;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #fff !important;
+}
+
+/* ====== Responsive Design ====== */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .btn-sm {
+        margin-bottom: 5px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
